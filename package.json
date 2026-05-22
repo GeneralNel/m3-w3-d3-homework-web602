@@ -1,0 +1,25 @@
+{
+  "name": "m3-w3-d3-homework-web602",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "sass": "sass --watch scss:css",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GeneralNel/m3-w3-d3-homework-web602.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/GeneralNel/m3-w3-d3-homework-web602/issues"
+  },
+  "homepage": "https://github.com/GeneralNel/m3-w3-d3-homework-web602#readme",
+  "devDependencies": {
+    "sass": "^1.100.0"
+  }
+}
